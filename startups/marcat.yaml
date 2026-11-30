@@ -1,0 +1,80 @@
+name: MarCat
+tagline: Billing and stock software for independent supermarkets in India
+description: >-
+  MarCat runs the counter and the back room of an independent supermarket or
+  kirana store. Staff scan barcodes for GST bills, sell loose staples by weight,
+  and keep billing on several counters that share one stock. The owner sees
+  customer credit (khata), loyalty points, supplier purchases and dues, and a
+  reorder list built from what actually sold. Each store also gets its own
+  online shop for home delivery, where a delivered order becomes the bill. It
+  runs in the browser on the store's PC or an Android phone and keeps billing
+  when the internet drops. The team runs its own supermarket in Ahmedabad,
+  which has billed on MarCat since April 2026.
+problem: >-
+  Independent grocery stores keep bills, stock, customer credit and supplier
+  dues in separate tools and notebooks, and often reorder on the distributor
+  salesman's word instead of their own sales.
+audience:
+  - Independent supermarket owners in India
+  - Kirana and grocery store owners
+website: https://www.marcat.in/
+access:
+  - kind: demo
+    url: https://www.marcat.in/contact
+categories:
+  - business-software
+  - commerce
+stage: live
+pricing:
+  model: paid
+  entry_price:
+    amount_minor: 799900
+    currency: inr
+    interval: year
+  pricing_url: https://www.marcat.in/pricing
+company:
+  name: Sebretail India Private Limited
+  relationship: parent
+location:
+  country: IN
+  city: Ahmedabad
+founded:
+  precision: year
+  value: "2026"
+platforms:
+  - web
+  - android
+links:
+  - kind: blog
+    url: https://www.marcat.in/guides
+  - kind: social
+    network: youtube
+    url: https://www.youtube.com/@marcat_in
+logo:
+  path: logo.png
+  alt: The MarCat logo, an orange cat face
+gallery:
+  - path: billing.png
+    alt: The MarCat billing screen on a phone, with five scanned snack items, their quantities and the invoice value
+sources:
+  - url: https://www.marcat.in/
+    title: Official MarCat website
+  - url: https://www.marcat.in/pricing
+    title: MarCat pricing page
+  - url: https://www.marcat.in/icon.png
+    title: Original MarCat icon from its official website
+  - url: https://www.marcat.in/media/ui-pos.png
+    title: MarCat billing screen image from its official website
+launch:
+  title: MarCat launches on Product Hunt
+  summary: >-
+    MarCat was launched on Product Hunt as billing and stock software built
+    inside a working supermarket.
+  occurred_on:
+    precision: day
+    value: "2026-11-11"
+  date_basis: effective
+  source:
+    url: https://www.producthunt.com/products/marcat/launches/marcat
+    title: "MarCat: Billing and stock software built inside a real supermarket"
+    locator: The launch page gives the launch date, scheduled 2026-11-11T00:01:00-08:00.
