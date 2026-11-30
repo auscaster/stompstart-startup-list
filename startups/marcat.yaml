@@ -55,7 +55,7 @@ logo:
   alt: The MarCat logo, an orange cat face
 gallery:
   - path: billing.png
-    alt: The MarCat billing screen on a phone, with five scanned snack items, their quantities and the invoice value
+    alt: The MarCat billing screen on a phone, with five scanned snack items, their quantities and amounts
 sources:
   - url: https://www.marcat.in/
     title: Official MarCat website
