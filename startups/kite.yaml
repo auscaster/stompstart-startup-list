@@ -1,0 +1,82 @@
+name: Kite
+tagline: A design canvas that people and their AI agents edit together
+description: >-
+  Kite is a design tool where a team and its AI agents work in the same file.
+  Agents such as Claude, ChatGPT, Cursor or Codex connect through a hosted MCP
+  server and create ordinary layers (frames, text, components and auto layout)
+  that people can select and edit, while teammates edit the file live. Designs
+  can be pasted into Figma, or a frame can be copied as HTML, React or Tailwind.
+  Kite does not run its own model or sell AI credits: the agent runs on the plan
+  its user already has. It works in the browser and as an app for Mac and Windows.
+problem: Most AI design generators produce flat images or code, so a team cannot keep editing what the agent made in a normal design file.
+audience:
+  - Product designers who work with AI coding agents
+  - Developers who want an agent to sketch interfaces they can then adjust by hand
+  - Small product teams sharing one design file
+website: https://kite.new/
+access:
+  - kind: signup
+    url: https://kite.new/pricing
+  - kind: download
+    url: https://kite.new/download
+categories:
+  - ai-and-agents
+  - developer-tools
+stage: live
+pricing:
+  model: freemium
+  entry_price:
+    amount_minor: 1600
+    currency: usd
+    interval: month
+  pricing_url: https://kite.new/pricing
+company:
+  name: Kite
+  relationship: independent
+location:
+  country: US
+founded:
+  precision: year
+  value: "2026"
+platforms:
+  - web
+  - macos
+  - windows
+links:
+  - kind: changelog
+    url: https://kite.new/changelog
+  - kind: blog
+    url: https://kite.new/blog
+  - kind: source
+    url: https://github.com/kitedotnew/kite-agent-plugins
+  - kind: social
+    network: x
+    url: https://x.com/kitedotnew
+logo:
+  path: logo.png
+  alt: The Kite logo on a square background
+gallery:
+  - path: agent-tab.png
+    alt: An AI agent working in a Kite file, with its activity shown in the agent tab beside the canvas
+  - path: design-panel.png
+    alt: The Kite editor with a frame selected and its layout, fill and text settings in the design panel
+  - path: components.png
+    alt: A component and its variants on the Kite canvas
+sources:
+  - url: https://kite.new/
+    title: Kite official website
+  - url: https://kite.new/pricing
+    title: Kite plans and pricing, including the free plan
+  - url: https://kite.new/changelog
+    title: Kite changelog, whose first entry dates the public release
+launch:
+  title: Kite releases its design tool for people and agents
+  summary: The first public release of the Kite canvas, with frames, auto layout, components, live collaboration and connections for Claude, Codex, Cursor and other agents.
+  occurred_on:
+    precision: day
+    value: "2026-10-06"
+  date_basis: announced
+  source:
+    url: https://kite.new/changelog
+    title: Kite changelog
+    locator: The earliest entry, dated October 6, 2026, titled "The design tool your agent works in".
