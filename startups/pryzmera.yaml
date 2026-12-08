@@ -1,0 +1,48 @@
+name: Pryzmera
+tagline: An extremely fast PDF viewer built for massive documents
+description: >-
+  Pryzmera is a PDF viewer for Windows built to handle very large, complex
+  documents without lag. It renders pages on the GPU, opens files up to ten
+  times faster than other viewers and renders pages roughly a thousand times
+  faster, so panning and zooming stay smooth in thousand-page manuals and
+  technical drawings. Text search in a thousand-page PDF typically finishes in
+  0.03 seconds or less, and the same window doubles as an image viewer for
+  images with billions of pixels.
+problem: Large PDFs such as technical drawings and thousand-page manuals lag, stutter and search slowly in ordinary viewers.
+audience:
+  - Engineers and architects working with technical drawings
+  - People who read very large PDF manuals and reports
+website: https://pryzmera.com/
+access:
+  - kind: download
+    url: https://pryzmera.com/
+categories:
+  - productivity
+stage: live
+pricing:
+  model: paid
+  entry_price:
+    amount_minor: 6000
+    currency: usd
+    interval: one_off
+platforms:
+  - windows
+logo:
+  path: logo.png
+  alt: Pryzmera logo
+sources:
+  - url: https://pryzmera.com/
+    title: Pryzmera official website
+  - url: https://news.ycombinator.com/item?id=50730306
+    title: Show HN - Pryzmera, fast PDF viewer fully rendering on the GPU
+launch:
+  title: Pryzmera launches a GPU-rendered PDF viewer for massive documents
+  summary: Public launch on Hacker News of a Windows PDF viewer that renders pages on the GPU.
+  occurred_on:
+    precision: day
+    value: "2026-12-02"
+  date_basis: announced
+  source:
+    url: https://news.ycombinator.com/item?id=50730306
+    title: Show HN - Pryzmera - Fast PDF viewer fully rendering on the GPU
+    locator: The submission title and its "Show HN" prefix, posted 2 December 2026
