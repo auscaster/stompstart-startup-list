@@ -1,0 +1,35 @@
+name: TierSpace
+tagline: Free online tier list maker for games, anime and everyday rankings
+description: >-
+  TierSpace is a free tier list maker that runs entirely in the browser with no
+    sign-up required. Users start from ready-made templates for games, anime,
+      food and other topics, drag items between S-F tiers, and export the finished
+        ranking as an HD image without a watermark or share it with a single link.
+        problem: >-
+          Group rankings usually happen in messy chat threads where nobody can see the
+            full picture. TierSpace gives one shared visual board that anyone can open,
+              rearrange and share, so debates about the best characters, maps or foods
+                settle in minutes instead of hours.
+                audience:
+                  - Gamers ranking characters, maps and weapons
+                    - Content creators making ranking videos
+                      - Teachers, friends and teams settling everyday favorites
+                      website: https://tierspace.app/
+                      access:
+                        - kind: browse
+                            url: https://tierspace.app/
+                            categories:
+                              - everyday-life
+                              stage: live
+                              pricing:
+                                model: free
+                                platforms:
+                                  - web
+                                  logo:
+                                    path: logo.svg
+                                      alt: The TierSpace logo, a dark rounded square with six colored tier bars in red, orange, yellow, green, blue and purple
+                                      sources:
+                                        - url: https://tierspace.app/
+                                            title: "Tier List Maker – Create Free Tier Lists Online | TierSpace"
+                                                locator: The homepage states the maker is free, needs no sign-up and exports HD images without a watermark.
+                                                
