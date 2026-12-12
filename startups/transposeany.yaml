@@ -1,0 +1,55 @@
+name: TransposeAny
+tagline: A free Chrome extension for learning songs from YouTube, Instagram Reels and Spotify
+description: >-
+  TransposeAny adds a practice panel beside the YouTube, Instagram Reels and
+  Spotify web players. Musicians can move a song up or down by as much as 12
+  semitones while the tempo stays the same, play it anywhere from a quarter
+  speed to double speed without the pitch moving, read chord names detected
+  from the audio as the song plays, and set loops whose start and end fall on
+  the beat. A metronome follows the song's own beat, and an equaliser helps
+  bring out one part. Processing happens on the user's computer and no audio
+  is uploaded. It is free, with no account and no ads.
+problem: >-
+  Musicians learning a song from a video often need it in another key or at a
+  slower speed, and usually have to leave the player to get either.
+audience:
+  - Guitarists, pianists and singers learning songs by ear
+  - Music teachers and students
+website: https://www.transposeany.com
+access:
+  - kind: install
+    url: https://chromewebstore.google.com/detail/kflcnmmlinpcnfklgmblgkhddfhkjmba
+categories:
+  - media
+  - education
+stage: live
+pricing:
+  model: free
+company:
+  name: TransposeAny
+  relationship: independent
+location:
+  country: IN
+platforms:
+  - browser_extension
+logo:
+  path: logo.png
+  alt: A black double music note on a yellow badge with a wavy edge
+sources:
+  - url: https://www.transposeany.com
+    title: TransposeAny official website
+  - url: https://chromewebstore.google.com/detail/kflcnmmlinpcnfklgmblgkhddfhkjmba
+    title: TransposeAny on the Chrome Web Store
+launch:
+  title: TransposeAny launches on CLAPSTORM
+  summary: >-
+    TransposeAny was listed as a launch in the CLAPSTORM weekly round that ran
+    from December 2 to December 9, 2026, in the Education category.
+  occurred_on:
+    precision: month
+    value: "2026-12"
+  date_basis: announced
+  source:
+    url: https://www.clapstorm.com/p/transposeany
+    title: TransposeAny on CLAPSTORM
+    locator: The line under the clap count, which gives the launch round as Dec 2 to Dec 9, 2026
