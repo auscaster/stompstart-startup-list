@@ -1,0 +1,41 @@
+name: Marquorum
+tagline: Affiliate network for creators who want a say in which services launch
+description: >-
+  Marquorum lets creators explore software services, apply to promote them
+  and earn commission on eligible referred subscriptions. Creators can also
+  vote on proposed services. Its first offer, Revenue Scout, helps businesses
+  find public conversations where someone is looking for help.
+website: https://marquorum.com/
+access:
+  - kind: demo
+    url: https://marquorum.com/demo
+  - kind: browse
+    url: https://marquorum.com/
+categories:
+  - marketing
+  - ai-and-agents
+stage: live
+pricing:
+  model: free
+logo:
+  path: logo.png
+  alt: Marquorum app icon
+sources:
+  - url: https://marquorum.com/about
+    title: About Marquorum and Founder Josef Holm
+  - url: https://marquorum.com/demo
+    title: Interactive partner demo
+launch:
+  title: Akii announces the launch of Marquorum with Revenue Scout
+  summary: >-
+    Akii announced the launch of its creator affiliate network on
+    September 7, 2026. The announcement names Revenue Scout as the first
+    service available through Marquorum.
+  occurred_on:
+    precision: day
+    value: "2026-09-07"
+  date_basis: announced
+  source:
+    url: https://www.einnews.com/pr_news/940272110/akii-technologies-launches-marquorum-the-affiliate-network-for-creators-debuting-with-revenue-scout
+    title: Akii Technologies Announces the Marquorum Launch
+    locator: The company announcement dated September 7, 2026. The opening paragraph announces Marquorum's launch and identifies Revenue Scout as its first service.
