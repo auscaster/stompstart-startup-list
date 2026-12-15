@@ -1,0 +1,52 @@
+{
+  "name": "DeedArc",
+  "tagline": "UK property bridging finance software for limited companies",
+  "description": "DeedArc gives UK limited companies a web workspace to estimate the cost of a property bridge and prepare the information a lender will need. A company can then decide which matched lenders can review its case and compare the written terms those lenders return. The public calculator works without an account.",
+  "website": "https://deedarc.com/",
+  "access": [
+    {
+      "kind": "browse",
+      "url": "https://deedarc.com/tools/bridging-loan-calculator/"
+    }
+  ],
+  "categories": [
+    "finance",
+    "business-software"
+  ],
+  "stage": "live",
+  "pricing": {
+    "model": "unknown"
+  },
+  "logo": {
+    "path": "logo.png",
+    "alt": "DeedArc crown arch app icon"
+  },
+  "sources": [
+    {
+      "url": "https://deedarc.com/",
+      "title": "DeedArc product overview"
+    },
+    {
+      "url": "https://deedarc.com/tools/bridging-loan-calculator/",
+      "title": "DeedArc public bridging loan calculator"
+    },
+    {
+      "url": "https://deedarc.com/brand/deedarc-crown-arch-icon.svg",
+      "title": "Original DeedArc app icon served by the site"
+    }
+  ],
+  "launch": {
+    "title": "DeedArc opens its UK bridging finance workspace",
+    "summary": "DeedArc made its online workspace publicly available on 1 December 2026. Its calculator and case preparation workflow are designed for UK limited companies exploring a property bridge.",
+    "occurred_on": {
+      "precision": "day",
+      "value": "2026-12-01"
+    },
+    "date_basis": "effective",
+    "source": {
+      "url": "https://www.cherryplc.co.uk/industry/pressreleases/details/25213",
+      "title": "DeedArc launches a workspace for UK property bridging finance",
+      "locator": "The first paragraph states the public launch date. The following paragraphs describe the calculator and lender comparison workflow."
+    }
+  }
+}
