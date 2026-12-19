@@ -1,0 +1,33 @@
+name: Voxel Wreck
+tagline: Free browser voxel destruction heist game with physics puzzles
+description: >-
+  Voxel Wreck is a free first-person 3D destruction heist game that runs in the
+  browser. Players break into voxel-built banks with a sledgehammer, power drill
+  and limited dynamic tools, smashing through walls and cracking safes across
+  bite-sized physics puzzles. No download is needed: each heist loads instantly
+  from the website.
+problem: >-
+  Physics destruction games usually require large downloads or powerful PCs.
+  Voxel Wreck condenses the heist fantasy into short browser levels that anyone
+  can play during a coffee break.
+audience:
+  - Casual gamers who enjoy destruction physics
+  - Players looking for quick free browser games
+website: https://voxelwreck.com/
+access:
+  - kind: browse
+    url: https://voxelwreck.com/
+categories:
+  - games
+stage: live
+pricing:
+  model: free
+platforms:
+  - web
+logo:
+  path: logo.png
+  alt: The Voxel Wreck logo, a blocky voxel letter V on a dark blue background
+sources:
+  - url: https://voxelwreck.com/
+    title: Voxel Wreck official website
+    locator: The homepage describes a first-person voxel destruction heist game playable free in the browser.
