@@ -1,0 +1,61 @@
+name: NeuLume OCR
+tagline: Burned-in video subtitles to SRT + batch OCR images
+description: >-
+  NeuLume OCR extracts burned-in subtitles and on-screen text directly from
+  video frames (MP4, MOV, M4V, MKV, WebM) and exports editable SRT and WebVTT
+  files, including for silent screen recordings. It also searches for text and
+  its timestamps across video frames, and runs batch OCR on up to 1,000 images
+  or screenshots with XLSX and JSONL export. Developers can use the Batch OCR
+  API v1 or a local stdio MCP connector with 7 Agent Skills. A free trial works
+  without login (300 points, up to 5 files); paid use is one-time point packs
+  from $4.99 with no subscription.
+problem: Text burned into video frames or screenshots cannot be searched, edited or exported without manual transcription.
+audience:
+  - Video creators and editors
+  - Content and localization teams
+  - Developers building OCR workflows
+website: https://ocr.neulume.ai/en/
+access:
+  - kind: browse
+    url: https://ocr.neulume.ai/en/
+categories:
+  - ai-and-agents
+  - productivity
+stage: live
+pricing:
+  model: freemium
+  entry_price:
+    amount_minor: 499
+    currency: usd
+    interval: one_off
+  pricing_url: https://ocr.neulume.ai/en/pricing/
+company:
+  name: Stellwick Labs LLC
+  relationship: independent
+location:
+  country: US
+founded:
+  precision: year
+  value: "2026"
+platforms:
+  - web
+links:
+  - kind: docs
+    url: https://ocr.neulume.ai/en/docs/
+  - kind: source
+    url: https://github.com/neulume/neulume-ocr-mcp
+logo:
+  path: logo.png
+  alt: The NeuLume OCR app icon
+gallery:
+  - path: home.png
+    alt: NeuLume OCR homepage for video subtitle extraction and batch image OCR
+  - path: video.png
+    alt: Video OCR page exporting burned-in subtitles to SRT and WebVTT
+sources:
+  - url: https://ocr.neulume.ai/en/
+    title: NeuLume OCR official website
+  - url: https://ocr.neulume.ai/en/pricing/
+    title: NeuLume OCR pricing
+  - url: https://ocr.neulume.ai/en/about/
+    title: About NeuLume (Stellwick Labs LLC)
