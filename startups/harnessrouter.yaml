@@ -1,0 +1,74 @@
+# HarnessRouter, proposed for Stompstart. Facts from the startup's own site and launch coverage.
+name: HarnessRouter
+tagline: One API that runs complete agent harnesses inside your product
+description: >-
+  HarnessRouter gives a product team one API for running agent harnesses such
+  as Codex, Claude Code, Hermes and DeepSeek Harness, instead of wiring up
+  each harness on its own. A task runs in an isolated sandbox with its
+  sessions, files and tool calls handled by the router, and the team can add
+  or switch harnesses without rebuilding its backend. It is sold as a hosted
+  cloud billed by the minute an agent actually works, and the same interface
+  is open source under Apache 2.0 as a self-hosted Community Edition that
+  runs in one Docker container with the team's own model keys.
+problem: Putting a working agent inside a product means months of sandboxing, orchestration, retries and cost controls, repeated again for every harness a team wants to offer.
+audience:
+  - Product teams adding agent features
+  - Developers building on agent harnesses
+website: https://harnessrouter.ai/
+access:
+  - kind: signup
+    url: https://app.harnessrouter.ai/start
+categories:
+  - ai-and-agents
+  - developer-tools
+stage: live
+pricing:
+  model: usage_based
+  pricing_url: https://harnessrouter.ai/pricing
+company:
+  name: HarnessRouter Labs, Inc.
+  relationship: independent
+location:
+  country: US
+  city: San Francisco
+founded:
+  precision: year
+  value: "2026"
+platforms:
+  - web
+people:
+  - name: Kuanze Ma
+    role: Co-founder
+  - name: Richard Song
+    role: Co-founder
+links:
+  - kind: blog
+    url: https://harnessrouter.ai/blog
+  - kind: docs
+    url: https://harnessrouter.ai/docs
+  - kind: source
+    url: https://github.com/HarnessRouter/harnessrouter
+# The startup's own logo, the 512 pixel icon its site serves.
+# With no gallery, Stompstart screenshots the homepage.
+logo:
+  path: logo.png
+  alt: The HarnessRouter logo, a dark letter h beside a blue r that ends in a rightward arrow
+sources:
+  - url: https://harnessrouter.ai/
+    title: Official website
+  - url: https://harnessrouter.ai/pricing
+    title: HarnessRouter pricing
+  - url: https://www.ycombinator.com/launches/RpL-harnessrouter-bring-the-world-s-best-ai-agents-into-your-app-with-one-api
+    title: HarnessRouter launch on Launch YC
+# The first release, and the page that dates it.
+launch:
+  title: HarnessRouter launches its one API for agent harnesses
+  summary: The first public release opens the hosted router to product teams, with each task running in an isolated sandbox and billed by active agent work.
+  occurred_on:
+    precision: day
+    value: "2026-07-24"
+  date_basis: announced
+  source:
+    url: https://www.ycombinator.com/launches/RpL-harnessrouter-bring-the-world-s-best-ai-agents-into-your-app-with-one-api
+    title: HarnessRouter, bring the world's best AI agents into your app with one API
+    locator: The Launch YC post dated July 24, 2026 announcing the launch
