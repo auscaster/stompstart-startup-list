@@ -1,0 +1,28 @@
+name: NeuLume Proxy
+tagline: Compare proxy plans by usage, location and duration.
+description: >-
+  NeuLume Proxy helps QA teams plan regional checks for websites they manage.
+  Compare residential, mobile, datacenter and IPv6 plans by location, usage,
+  bandwidth and rental period using our free online calculator, review the
+  estimate, and register an order for later. Payments and live proxy connections
+  are not yet available. Pricing is available by configuration on our website.
+audience:
+  - QA teams
+  - Website managers
+website: https://proxy.neulume.ai/en/guide/bandwidth-planner/
+access:
+  - kind: browse
+    url: https://proxy.neulume.ai/en/guide/bandwidth-planner/
+categories:
+  - developer-tools
+stage: prelaunch
+pricing:
+  model: freemium
+platforms:
+  - web
+logo:
+  path: logo.png
+  alt: NeuLume logo
+sources:
+  - url: https://proxy.neulume.ai/en/guide/bandwidth-planner/
+    title: NeuLume Proxy bandwidth planner
