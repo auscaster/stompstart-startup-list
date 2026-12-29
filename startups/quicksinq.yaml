@@ -1,0 +1,51 @@
+name: QuickSinq
+tagline: Review PayPal payments and fees before they reach Wave
+description: >-
+  QuickSinq connects PayPal Business and Wave Accounting for small businesses in the US and Canada.
+  It prepares supported transactions for review. An owner can change the suggested Wave account and
+  choose which entries to approve. Supported sales go to Wave as income, with their processing fees
+  recorded separately as expenses. Subscription plans prepare new activity nightly. A one-time
+  option lets owners catch up on a selected calendar year. Connecting Wave requires Wave Pro or
+  Wave Advisor.
+problem: Preparing PayPal exports for Wave takes time, especially when payouts combine sales and processing fees.
+audience:
+  - Small business owners using PayPal Business and Wave Accounting
+website: https://quicksinq.com/
+access:
+  - kind: signup
+    url: https://quicksinq.com/auth/login
+categories:
+  - finance
+  - business-software
+stage: live
+pricing:
+  model: paid
+  entry_price:
+    amount_minor: 900
+    currency: usd
+    interval: month
+  pricing_url: https://quicksinq.com/pricing
+platforms:
+  - web
+logo:
+  path: logo.png
+  alt: QuickSinq's blue linked-arrow mark
+gallery:
+  - path: review-before-wave.jpg
+    alt: QuickSinq's Review Before Wave screen with four sample payments, suggested Wave accounts, and an approval button
+sources:
+  - url: https://quicksinq.com/
+    title: Official QuickSinq product page
+  - url: https://quicksinq.com/pricing
+    title: Official QuickSinq plans and requirements
+launch:
+  title: QuickSinq launches publicly
+  summary: QuickSinq opened paid access to its PayPal-to-Wave review workflow in October 2026.
+  occurred_on:
+    precision: month
+    value: "2026-10"
+  date_basis: effective
+  source:
+    url: https://www.producthunt.com/posts/quicksinq
+    title: QuickSinq launch on Product Hunt
+    locator: QuickSinq's 2026 launch card shows the launch date relative to the day the page is viewed.
