@@ -1,0 +1,47 @@
+name: Overdrive Lab Agent
+tagline: Draft and schedule social posts from a connected AI assistant
+description: >-
+  Overdrive Lab Agent connects a brand's social accounts to compatible AI clients such as
+  Codex and Claude through hosted MCP. A user can turn release notes into channel-specific
+  drafts, review the copy, and schedule approved posts on connected channels. The public
+  Agent subscription starts at $24.99 USD per brand per month with a seven-day trial that
+  requires a payment card. The full Overdrive Lab workspace is a separate private beta.
+problem: Brand owners have to turn one announcement into several drafts and keep track of what is approved for each channel.
+audience:
+  - Founders and social media managers who publish for a brand
+website: https://overdrivelab.com/agents
+access:
+  - kind: install
+    url: https://overdrivelab.com/codex
+categories:
+  - marketing
+  - ai-and-agents
+stage: live
+pricing:
+  model: paid
+  entry_price:
+    amount_minor: 2499
+    currency: usd
+    interval: month
+  pricing_url: https://overdrivelab.com/agents
+platforms:
+  - web
+logo:
+  path: logo.png
+  alt: The Overdrive Lab brand mark
+sources:
+  - url: https://overdrivelab.com/agents
+    title: Official Overdrive Lab Agent overview and pricing
+  - url: https://overdrivelab.com/codex
+    title: Official Overdrive Lab Agent setup for Codex
+launch:
+  title: Overdrive Lab Agent opens public signup
+  summary: The hosted Agent became publicly available as a paid per-brand plan on December 13, 2026.
+  occurred_on:
+    precision: day
+    value: "2026-12-13"
+  date_basis: effective
+  source:
+    url: https://founderuplift.com/idea/overdrive-lab-agent
+    title: Overdrive Lab Agent launch record on FounderUplift
+    locator: The Launch date field gives December 13, 2026 and the About section identifies the public Agent plan.
