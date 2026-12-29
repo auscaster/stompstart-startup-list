@@ -1,0 +1,50 @@
+name: Take Dictation
+tagline: Dictate English text at the cursor on Mac
+description: >-
+  Take Dictation types spoken English into the active text field in Mac apps such as Mail and Notes.
+  Speech recognition and routine cleanup run on the Mac. The app has no account and works on
+  Apple silicon with macOS 26 or later. The full app has a 14-day trial without a payment card,
+  with monthly and lifetime licences available afterward.
+problem: Writing messages and longer notes by keyboard can interrupt the flow of a spoken thought.
+audience:
+  - Mac users who write email, notes, and documents
+website: https://takedictation.com/
+access:
+  - kind: download
+    url: https://takedictation.com/download
+categories:
+  - productivity
+stage: live
+pricing:
+  model: paid
+  entry_price:
+    amount_minor: 900
+    currency: usd
+    interval: month
+  pricing_url: https://takedictation.com/pricing
+platforms:
+  - macos
+logo:
+  path: logo.png
+  alt: Take Dictation app icon
+gallery:
+  - path: privacy-settings.jpg
+    alt: Take Dictation Privacy settings explaining local transcription and the optional Apple Writing Tools review
+sources:
+  - url: https://takedictation.com/
+    title: Official Take Dictation product page
+  - url: https://takedictation.com/pricing
+    title: Official Take Dictation plans and system requirements
+  - url: https://www.producthunt.com/posts/take-dictation
+    title: Take Dictation on Product Hunt
+launch:
+  title: Take Dictation launches publicly on Mac
+  summary: The Mac dictation app launched publicly on October 27, 2026.
+  occurred_on:
+    precision: day
+    value: "2026-10-27"
+  date_basis: effective
+  source:
+    url: https://saasoutpost.com/p/takedictation-com
+    title: Take Dictation launch record on SaaS Outpost
+    locator: The First launched field in the Take Dictation listing gives October 27, 2026.
