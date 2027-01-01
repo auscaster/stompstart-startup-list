@@ -38,19 +38,17 @@ sources:
   - url: https://olenri.com/
     title: Official OLENRI website
   - url: https://apps.apple.com/app/olenri/id6792737971
-    title: OLENRI on the App Store
+    title: OLENRI on the App Store (version 1.0 released September 9, 2026)
   - url: https://play.google.com/store/apps/details?id=app.onri.clarity
     title: OLENRI on Google Play
-  - url: https://saasoutpost.com/p/olenri-com
-    title: OLENRI launch date and product classification on SaaS Outpost
 launch:
-  title: OLENRI launches
-  summary: First public launch of OLENRI, a mobile productivity app supporting personal decision-making and meaningful action.
+  title: OLENRI first Android release
+  summary: Google Play lists the Android release on July 23, 2026. The iOS version 1.0 followed on September 9, 2026. These are platform-specific release dates.
   occurred_on:
     precision: day
-    value: "2026-08-18"
-  date_basis: effective
+    value: "2026-07-23"
+    date_basis: effective
   source:
-    url: https://saasoutpost.com/p/olenri-com
-    title: OLENRI on SaaS Outpost
-    locator: "First launched: Aug 18, 2026; History: Launched Aug 18, 2026"
+    url: https://play.google.com/store/apps/details?id=app.onri.clarity
+    title: OLENRI on Google Play
+    locator: "About this app > App info > Released on: Jul 23, 2026"
