@@ -1,0 +1,56 @@
+name: OLENRI
+tagline: Find Your Next Step
+description: >-
+  OLENRI is a mobile productivity app for moments when a choice is difficult or a
+  direction is unclear. Describe the situation by voice or text, explore what
+  matters and compare options and trade-offs. Identify one practical next step
+  instead of staying in endless reflection. The final decision stays with you.
+  OLENRI supports 14 languages on iOS and Android, with five free requests per day
+  and optional Plus and Pro subscriptions.
+problem: >-
+  Decisions can become harder when priorities and possible actions are tangled.
+  More information alone may not help a person choose what to do next.
+audience:
+  - People weighing personal or professional choices
+  - Anyone exploring a new opportunity or meaningful change
+website: https://olenri.com/
+access:
+  - kind: download
+    url: https://apps.apple.com/app/olenri/id6792737971
+  - kind: download
+    url: https://play.google.com/store/apps/details?id=app.onri.clarity
+categories:
+  - productivity
+stage: live
+pricing:
+  model: freemium
+platforms:
+  - ios
+  - android
+people:
+  - name: Maksym Sultanov
+    role: Founder & Creator
+logo:
+  path: 39b75f547bf1d38f.png
+  alt: Original OLENRI emblem on a white square background
+gallery: []
+sources:
+  - url: https://olenri.com/
+    title: Official OLENRI website
+  - url: https://apps.apple.com/app/olenri/id6792737971
+    title: OLENRI on the App Store
+  - url: https://play.google.com/store/apps/details?id=app.onri.clarity
+    title: OLENRI on Google Play
+  - url: https://saasoutpost.com/p/olenri-com
+    title: OLENRI launch date and product classification on SaaS Outpost
+launch:
+  title: OLENRI launches
+  summary: First public launch of OLENRI, a mobile productivity app supporting personal decision-making and meaningful action.
+  occurred_on:
+    precision: day
+    value: "2026-08-18"
+  date_basis: effective
+  source:
+    url: https://saasoutpost.com/p/olenri-com
+    title: OLENRI on SaaS Outpost
+    locator: "First launched: Aug 18, 2026; History: Launched Aug 18, 2026"
